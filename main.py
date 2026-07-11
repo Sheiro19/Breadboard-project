@@ -1,5 +1,4 @@
 from machine import Pin
-from time import sleep
 
 led1 = Pin(21, Pin.OUT)
 led2 = Pin(22, Pin.OUT)
@@ -17,4 +16,3 @@ while True:
         led2.value(1)
     else:
         led2.value(0)
-    sleep(0.5)
